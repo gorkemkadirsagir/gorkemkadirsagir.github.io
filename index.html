@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Görkem Kadir Sağır | Web, API ve Android geliştirme</title>
+<meta name="description" content="ÇOMÜ Teknik Bilimler Meslek Yüksekokulu (TBMYO) Bilgisayar Programcılığı bölümü öğrencisi Görkem Kadir Sağır'ın projeleri: .NET API'leri, web siteleri, Android uygulaması ve tarayıcı eklentisi.">
+<meta name="theme-color" content="#0a0b0d">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://gorkemkadirsagir.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Görkem Kadir Sağır">
+<meta property="og:description" content="Projelerim, kodları ve sayfada çalışan örnekleriyle.">
+<meta property="og:url" content="https://gorkemkadirsagir.github.io/">
+<meta property="og:image" content="https://gorkemkadirsagir.github.io/img/onizleme.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/ikon.svg" type="image/svg+xml">
+<link rel="preload" href="font/display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/display-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="atla" href="#isler">İçeriğe geç</a>
+<header class="ust">
+  <a class="ad" href="#top">Görkem Kadir Sağır</a>
+  <nav aria-label="Ana menü">
+    <a href="#isler">İşler</a>
+    <a href="#hakkimda">Hakkımda</a>
+    <a href="https://github.com/gorkemkadirsagir">GitHub</a>
+    <button type="button" id="ara-ac">Ara</button>
+  </nav>
+</header>
+<main>
+<section class="giris" id="top">
+  <h1 class="isim"><span>Görkem</span> <span>Kadir</span> <span>Sağır</span></h1>
+  <div class="tanit">
+    <p class="ozet">API'ler, web siteleri ve Android uygulamaları geliştiriyorum.</p>
+    <p class="soluk">ÇOMÜ TBMYO, Bilgisayar Programcılığı bölümü öğrencisi</p>
+  </div>
+</section>
+
+<section id="isler">
+  <h2 class="gizli">İşler</h2>
+  <article class="is" id="etkinlik">
+    <header><h3>Etkinlik Kayıt API</h3><p class="soluk">C#, .NET 10, Minimal API</p></header>
+    <div class="govde">
+      <div class="gorsel"><img loading="lazy" src="img/etkinlik.webp" width="1200" height="814" alt="Etkinlik Kayıt Sistemi'nin web arayüzü: solda etkinlik listesi, sağda yeni etkinlik formu"></div>
+      <div class="metin">
+        <p class="soz">Etkinlik ve katılımcı kaydı tutan API. Hatalı istek uygulama koduna hiç ulaşmaz, hangi alanın neden reddedildiği yanıtta yazar.</p>
+        <ul><li>15 entegrasyon testi</li><li>T.C. kimlik numarası ve tarih için özel doğrulama kuralları</li><li>OpenAPI 3.1 dokümanı ve web arayüzü</li></ul>
+        <p><a class="bag" href="https://github.com/gorkemkadirsagir/minimal-api-validation" aria-label="Etkinlik Kayıt API: kodu GitHub'da aç">Kodu GitHub'da aç</a></p>
+      </div>
+    </div>
+    <div class="dene">
+    <h4>Formu bozun, API'nin ne diyeceğini görün</h4>
+    <div class="istek">
+      <form id="kayit" novalidate>
+        <label for="k-ad">Ad soyad</label><input id="k-ad" name="adSoyad" value="A1" autocomplete="off">
+        <label for="k-ep">E-posta</label><input id="k-ep" name="eposta" value="ornek" autocomplete="off" inputmode="email">
+        <label for="k-et">E-posta (tekrar)</label><input id="k-et" name="epostaTekrar" value="baska@ornek.com" autocomplete="off" inputmode="email">
+        <label for="k-tel">Telefon</label><input id="k-tel" name="telefon" value="123" autocomplete="off" inputmode="tel">
+        <label for="k-yas">Yaş</label><input id="k-yas" name="yas" type="number" value="12">
+      </form>
+      <div class="yanit">
+        <p aria-live="polite"><b id="kod"></b> <span id="kodmetin"></span></p>
+        <pre tabindex="0" aria-label="API yanıtı"><code id="json"></code></pre>
+      </div>
+    </div>
+    <p class="tuslar"><button type="button" id="gecerli">Geçerli bilgiyle doldur</button> <button type="button" id="hatali">Hatalı örneği getir</button></p>
+  </div>
+  </article>
+  <article class="is" id="adim">
+    <header><h3>Adım Adım</h3><p class="soluk">Java, Android, JavaScript, Firebase</p></header>
+    <div class="govde">
+      <div class="gorsel"><div class="telefonlar"><img loading="lazy" src="img/ders.webp" width="540" height="1074" alt="Ellerimi Yıkıyorum dersinin ilk adımı: musluğu aç"><img loading="lazy" src="img/test.webp" width="540" height="1074" alt="Ders sonu sorusu ve üç seçenek"><img loading="lazy" src="img/karne.webp" width="540" height="1074" alt="Öğrenci karnesi: biten ders, çözülen test ve başarı oranı"></div></div>
+      <div class="metin">
+        <p class="soz">Özel eğitim öğrencilerine günlük yaşam becerilerini sesli ve adım adım öğreten Android uygulaması. Öğretmen her öğrencinin gelişimini karneden izler.</p>
+        <ul><li>12 mekânda 25 ders; öğrenci, öğretmen ve yönetici rolleri</li><li>İnternetsiz kullanım, telefonlar arasında canlı eşitleme</li><li>Her okulun verisini ayıran Firestore güvenlik kuralları</li></ul>
+        <p><a class="bag" href="https://github.com/gorkemkadirsagir/adim-adim" aria-label="Adım Adım: kodu GitHub'da aç">Kodu GitHub'da aç</a></p>
+      </div>
+    </div>
+  </article>
+  <article class="is" id="rehber">
+    <header><h3>PhoneBookApp</h3><p class="soluk">C#, ASP.NET Core MVC, EF Core, SQL Server</p></header>
+    <div class="govde">
+      <div class="gorsel"><div class="dene">
+    <h4>Rolü değiştirin, yetkiler değişsin</h4>
+    <div class="tuslar">
+      <fieldset><legend>Giriş yapan</legend>
+        <label><input type="radio" name="rol" value="User" checked> <span>User</span></label>
+        <label><input type="radio" name="rol" value="Admin"> <span>Admin</span></label>
+      </fieldset>
+      <button type="button" id="dogrudan">/Contacts/Create adresini aç</button>
+    </div>
+    <p id="rol-durum" aria-live="polite"></p>
+    <ul id="kisiler"></ul>
+  </div></div>
+      <div class="metin">
+        <p class="soz">Rol tabanlı yetkilendirme kullanan telefon rehberi. Admin kayıtları yönetir, User yalnızca görüntüler.</p>
+        <ul><li>Yetki kontrolü arayüzde değil, sunucuda</li><li>Silme yalnızca onay formundan yapılır</li><li>Parolalar kodda değil, ayrı gizli ayarlarda</li></ul>
+        <p><a class="bag" href="https://github.com/gorkemkadirsagir/phonebook-app" aria-label="PhoneBookApp: kodu GitHub'da aç">Kodu GitHub'da aç</a></p>
+      </div>
+    </div>
+  </article>
+  <article class="is" id="yildiz">
+    <header><h3>Yıldız Sıralayıcı</h3><p class="soluk">JavaScript, Chrome Manifest V3</p></header>
+    <div class="govde">
+      <div class="gorsel"><div class="dene">
+    <h4>En az yorum sayısını 0 yapın, tek yorumlu lamba başa geçsin</h4>
+    <div class="tuslar">
+      <button type="button" id="sirala">Yıldıza göre sırala</button>
+      <label for="enaz">En az yorum</label><input id="enaz" type="number" min="0" value="10">
+    </div>
+    <p id="siralama-durum" aria-live="polite">Sıralama kapalı.</p>
+    <ul id="urunler"></ul>
+  </div></div>
+      <div class="metin">
+        <p class="soz">Trendyol'daki ürün listesini yorum puanına göre sıralayan Chrome eklentisi. Az yorumlu ürünleri sona atar, böylece tek yorumla 5 yıldız alan ürün öne geçemez.</p>
+        <ul><li>Sayfayı kaydırdıkça gelen ürünleri de sıralar</li><li>Ek izin istemez, yalnızca trendyol.com'da çalışır</li></ul>
+        <p><a class="bag" href="https://github.com/gorkemkadirsagir/trendyol-yildiz-siralayici" aria-label="Yıldız Sıralayıcı: kodu GitHub'da aç">Kodu GitHub'da aç</a></p>
+      </div>
+    </div>
+  </article>
+  <div class="kisa">
+    <a class="satir" id="lokma" href="https://github.com/gorkemkadirsagir/lokma-mekan-rehberi">
+      <h3>Lokma</h3>
+      <p>Mekân arama, puanlama ve yorum sitesi.<br><span class="soluk">PHP, Laravel, SQLite</span></p>
+      <img loading="lazy" src="img/lokma.webp" width="1200" height="814" alt="Lokma'nın mekân arama sayfası">
+    </a>
+    <a class="satir" id="hava" href="https://github.com/gorkemkadirsagir/hava-durumu-mvc">
+      <h3>Hava Durumu MVC</h3>
+      <p>OpenWeather verisiyle şehirlerin güncel hava durumu.<br><span class="soluk">C#, ASP.NET Core MVC</span></p>
+      <img loading="lazy" src="img/hava.webp" width="1200" height="814" alt="Hava Durumu uygulamasında İstanbul">
+    </a>
+    <a class="satir" id="blog" href="https://github.com/gorkemkadirsagir/flask-blog">
+      <h3>Flask Blog</h3>
+      <p>Girişle yazı yayımlanan, veritabanı istemeyen blog.<br><span class="soluk">Python, Flask, Jinja2</span></p>
+      <img loading="lazy" src="img/blog.webp" width="1200" height="814" alt="Flask Blog ana sayfası">
+    </a>
+  </div>
+</section>
+
+<section id="hakkimda">
+  <h2 class="gizli">Hakkımda</h2>
+  <p class="buyuk">Çanakkale Onsekiz Mart Üniversitesi Teknik Bilimler Meslek Yüksekokulu'nda Bilgisayar Programcılığı bölümü öğrencisiyim.</p>
+  <dl>
+    <div><dt>C# ve .NET</dt><dd>Etkinlik Kayıt API, PhoneBookApp, Hava Durumu MVC</dd></div>
+    <div><dt>JavaScript</dt><dd>Adım Adım, Yıldız Sıralayıcı</dd></div>
+    <div><dt>Java ve Android</dt><dd>Adım Adım</dd></div>
+    <div><dt>PHP ve Laravel</dt><dd>Lokma</dd></div>
+    <div><dt>Python ve Flask</dt><dd>Flask Blog</dd></div>
+    <div><dt>Veritabanı</dt><dd>SQL Server, SQLite, Firestore</dd></div>
+  </dl>
+</section>
+</main>
+<footer>
+  <div class="ayak">
+    <div class="iletisim">
+      <a class="dev" href="https://github.com/gorkemkadirsagir">github.com/<wbr>gorkemkadirsagir</a>
+      <p class="serbest">Freelance işlere açığım</p>
+    </div>
+    <nav aria-label="Projeler">
+      <p class="soluk">Projeler</p>
+      <ul><li><a href="#etkinlik">Etkinlik Kayıt API</a></li><li><a href="#adim">Adım Adım</a></li><li><a href="#rehber">PhoneBookApp</a></li><li><a href="#yildiz">Yıldız Sıralayıcı</a></li><li><a href="#lokma">Lokma</a></li><li><a href="#hava">Hava Durumu MVC</a></li><li><a href="#blog">Flask Blog</a></li></ul>
+    </nav>
+    <nav aria-label="Sayfa">
+      <p class="soluk">Sayfa</p>
+      <ul><li><a href="#isler">İşler</a></li><li><a href="#hakkimda">Hakkımda</a></li><li><a href="#top">Başa dön</a></li></ul>
+    </nav>
+  </div>
+</footer>
+<dialog id="ara" aria-label="Sitede ara">
+  <input id="ara-kutu" type="text" placeholder="Proje veya teknoloji yazın" aria-label="Proje veya teknoloji" autocomplete="off">
+  <ul id="ara-liste"></ul>
+</dialog>
+<script src="uygulama.js"></script>
+</body>
+</html>
